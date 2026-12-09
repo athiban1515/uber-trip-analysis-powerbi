@@ -55,17 +55,28 @@ See [Data Dictionary](Documentation/Data_Dictionary.md) and [Data Preparation & 
 
 ```text
 uber-trip-analysis-powerbi/
-├── README.md
+│
+├── PowerBI/
+│   └── Uber_Trip_Analysis.pbix
+│
+├── Dataset/
+│   └── Location Table.xlsx
+|   └── User Trip Details.xlsx
+│
 ├── Documentation/
 │   ├── Project_Overview.md
 │   ├── Data_Dictionary.md
-│   ├── Data_Preparation_and_Model.md
-│   ├── DAX_Measures.md
-│   ├── Dashboard_Guide.md
-│   ├── Business_Insights.md
-│   └── Master_Project_Plan.md
-└── data/
-    └── README.md
+│   └── Business_Insights.md
+│
+├── Screenshots/
+│   ├── Overview.png
+│   ├── Time_Analysis.png
+│   └── Details.png
+│
+├── Report/
+│   └── Uber_Trip_Analysis.pdf
+│
+└── README.md
 ```
 
 ## Project Status
