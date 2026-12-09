@@ -78,9 +78,3 @@ uber-trip-analysis-powerbi/
 │
 └── README.md
 ```
-
-## Project Status
-
-The report build is complete. Documentation and final validation are in progress. Screenshots and verified business findings can be added after checking the final PBIX.
-
----
