@@ -19,6 +19,8 @@ Analysis areas include:
 
 **Interactions:** Date and city filters, metric selectors, dynamic titles, and bookmark-driven information/reset/navigation actions where implemented.
 
+![Overview Dashboard](Screenshots/01_Overview_Analysis.png)
+
 ## 2. Time Analysis
 
 **Purpose:** Understand when trips take place and how demand varies throughout the day and week.
@@ -33,6 +35,8 @@ Analysis areas include:
 
 **Interactions:** Date and city filters and dynamic metric selection.
 
+![Time_Analysis Dashboard](Screenshots/02_Time_Analysis.png)
+
 ## 3. Details
 
 **Purpose:** Provide a record-level view for examining individual trips.
@@ -40,6 +44,8 @@ Analysis areas include:
 Fields may include Trip ID, Pickup Date/Time, Passenger Count, Vehicle Type, Payment Type, Trip Distance, Booking Value and Pickup Location. Confirm the exact columns shown in the final report.
 
 **Interactions:** Drill-through from summary pages, back navigation and a bookmark/action to return to the full record view where implemented.
+
+![Details Dashboard](Screenshots/03_Details.png)
 
 ## 4. Page Information Panels
 
