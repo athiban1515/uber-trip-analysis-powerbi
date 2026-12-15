@@ -30,11 +30,8 @@ See [Data Dictionary](Documentation/Data_Dictionary.md) and [Data Preparation & 
 |---|---|
 | [Project Overview](Documentation/Project_Overview.md) | Business context, objectives and scope |
 | [Data Dictionary](Documentation/Data_Dictionary.md) | Source tables and field descriptions |
-| [Data Preparation & Data Model](Documentation/Data_Preparation_and_Model.md) | Power Query steps and model relationships |
-| [DAX Measures](Documentation/DAX_Measures.md) | Main measures and calculated fields |
 | [Dashboard Guide](Documentation/Dashboard_Guide.md) | Purpose and functionality of each report page |
 | [Business Insights](Documentation/Business_Insights.md) | Template for recording validated findings |
-| [Master Project Plan](Documentation/Master_Project_Plan.md) | End-to-end build and review checklist |
 
 ## Key Analysis Areas
 
