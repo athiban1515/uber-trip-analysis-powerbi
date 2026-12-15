@@ -21,8 +21,6 @@ Analysis areas include:
 
 ![Overview Dashboard](Screenshots/01_Overview_Analysis.png)
 
-![Project Screenshot](Screenshots/01_Overview_Analysis.png)
-
 ## 2. Time Analysis
 
 **Purpose:** Understand when trips take place and how demand varies throughout the day and week.
