@@ -19,7 +19,7 @@ Analysis areas include:
 
 **Interactions:** Date and city filters, metric selectors, dynamic titles, and bookmark-driven information/reset/navigation actions where implemented.
 
-![Overview Dashboard](assets/01_Overview_Analysis.png)
+![Overview Dashboard](../assets/01_Overview_Analysis.png)
 
 ## 2. Time Analysis
 
