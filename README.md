@@ -12,6 +12,10 @@ This project uses Power BI to transform trip-level data into an interactive repo
 
 ![Overview Dashboard](assets/Overview_dashboard.gif)
 
+![Overview Dashboard](assets/Time_analysis_dashboard.gif)
+
+![Overview Dashboard](assets/Details_dashboard.gif)
+
 ## Tools & Skills
 
 - Power BI Desktop
