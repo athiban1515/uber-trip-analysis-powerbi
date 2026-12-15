@@ -10,6 +10,8 @@ This project uses Power BI to transform trip-level data into an interactive repo
 - **Time Analysis** – booking activity by pickup time, hour and day of the week.
 - **Details** – trip-level records for examining individual bookings.
 
+![Overview Dashboard](../assets/01_Overview_dashboard.gif)
+
 ## Tools & Skills
 
 - Power BI Desktop
