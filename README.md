@@ -5,7 +5,7 @@ activity for June 2024. The report analyses booking volume and value,
 trip distance and duration, payment preferences, vehicle usage, pickup
 and drop-off hotspots, and time-based demand patterns.
 
-> **Data scope:** The tutorial dataset represents New York City trips
+> **Data scope:** The dataset represents New York City trips
 > for June 2024. It contains approximately 103,728 trip records and a
 > separate location lookup table. This is a city- and month-specific
 > analysis, not a global Uber performance report. Confirm the exact
